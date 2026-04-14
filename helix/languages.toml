@@ -4,3 +4,12 @@ language-servers = ["rust-analyzer"]
 
 [language-server.rust-analyzer]
 command = "rust-analyzer"
+
+[[language]]
+name = "python"
+language-servers = ["pylsp"]
+
+[language-server.ruff]
+command = "ruff"
+args = ["server"]
+
