@@ -29,7 +29,7 @@ include /etc/sway/config-vars.d/*
 #
 # Example configuration:
 #
-output eDP-1 resolution 1920x1080 position 1920,0 scale 1.0
+output eDP-1 resolution 1920x1080 position 1920,0 scale 1.1
 #
 # You can get the names of your outputs by running: swaymsg -t get_outputs
 
@@ -214,6 +214,29 @@ bindsym $mod+r mode "resize"
 input * {
         xkb_layout "se"
 }
+
+# color scheme
+set $bg      #282828
+set $red     #cc241d
+set $green   #98971a
+set $yellow  #d79921
+set $blue    #458588
+set $purple  #b16286
+set $aqua    #689d6a
+set $gray    #a89984
+
+# class                 border  backgr. text    indicator child_border
+client.focused          $blue   $bg     $yellow $aqua     $blue
+client.focused_inactive $yellow $bg     $gray   $bg       $bg
+client.unfocused        $gray   $bg     $gray   $bg       $bg
+
+# gaps
+gaps inner 8
+smart_gaps on
+smart_borders on
+
+# remove client bar
+default_border pixel 2
 
 #
 # Status Bar:
