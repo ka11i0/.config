@@ -10,3 +10,7 @@ alias glo='git log --oneline'
 
 # bash
 alias rld='. ~/.bashrc'
+
+# misc
+alias prg='cd ~/Documents/prg'
+alias gcfg='cd ~/.config'
