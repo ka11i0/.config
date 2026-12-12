@@ -1,12 +1,50 @@
-theme = "gruvbox"
+theme = "catppuccin_mocha"
 
 [editor]
-bufferline = "multiple"
+line-number = "relative"          # Great for jump motions (e.g., 5j, 12k)
+mouse = false                     # Prevents accidental cursor jumps; keeps terminal copy/paste native
+cursorline = true                 # Highlights the active line
+bufferline = "multiple"           # Shows open file tabs at the top when >1 file is open
+true-color = true                 # Forces 24-bit color support
+color-modes = true                # Color-codes the statusline mode indicator (NORMAL, INSERT, SELECT)
+rulers = [100]                    # Subtle vertical guide at 100 characters
+auto-format = true                # Automatically format on save (when an LSP/formatter is available)
+completion-trigger-len = 1        # Show autocomplete after typing 1 character
+idle-timeout = 50                 # Faster popup/diagnostic responsiveness (in ms)
 
 [editor.cursor-shape]
-insert = "bar"
-normal = "block"
-select = "underline"
+insert = "bar"                    # Thin vertical bar in insert mode
+normal = "block"                  # Classic block in normal mode
+select = "underline"              # Underline in select mode
 
 [editor.file-picker]
-hidden = false
+hidden = false                    # Show dotfiles (like .gitignore or .env) in the fuzzy picker
+
+[editor.indent-guides]
+render = true
+character = "╎"                   # Subtle vertical indent guides
+skip-levels = 1                   # Don't draw a guide on the first indentation level
+  
+[editor.lsp]
+display-messages = true           # Show LSP progress/status messages
+display-inlay-hints = false       # Keep off by default to avoid visual clutter (toggleable via Space + h)
+
+[editor.inline-diagnostics]
+cursor-line = "hint"              # Show diagnostics inline on the line your cursor is on
+other-lines = "disable"           # Keep the rest of the file clean
+
+[editor.statusline]
+left = ["mode", "spinner", "version-control", "file-name", "read-only-indicator", "file-modification-indicator"]
+right = ["diagnostics", "selections", "position", "file-encoding", "file-type"]
+
+# --- Quality-of-Life Keybindings ---
+
+[keys.normal]
+# Quick buffer (tab) switching with Alt + , / . and closing with Alt + w
+"A-," = "goto_previous_buffer"
+"A-." = "goto_next_buffer"
+"A-w" = ":buffer-close"
+
+# Make 'X' select the line above (complements 'x' selecting the line below)
+[keys.select]
+X = "select_line_above"
