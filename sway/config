@@ -30,6 +30,8 @@ include /etc/sway/config-vars.d/*
 # Example configuration:
 #
 output eDP-1 resolution 1920x1080 position 1920,0 scale 1.1
+output * bg #11111b solid_color
+
 #
 # You can get the names of your outputs by running: swaymsg -t get_outputs
 
@@ -213,23 +215,11 @@ bindsym $mod+r mode "resize"
 
 input type:keyboard {
     xkb_layout "us,se"
-    xkb_options "grp:alt_shift_toggle"
+    xkb_options "grp:rctrl_rshift_toggle"
 }
 
 # color scheme
-set $bg      #282828
-set $red     #cc241d
-set $green   #98971a
-set $yellow  #d79921
-set $blue    #458588
-set $purple  #b16286
-set $aqua    #689d6a
-set $gray    #a89984
-
-# class                 border  backgr. text    indicator child_border
-client.focused          $blue   $bg     $yellow $aqua     $blue
-client.focused_inactive $yellow $bg     $gray   $bg       $bg
-client.unfocused        $gray   $bg     $gray   $bg       $bg
+include ~/.config/sway/colors
 
 # gaps
 gaps inner 8

@@ -1,0 +1,38 @@
+{
+  "colors": {
+    "rosewater": { "default": { "hex": "#f5e0dc", "hex_stripped": "f5e0dc" } },
+    "flamingo":  { "default": { "hex": "#f2cdcd", "hex_stripped": "f2cdcd" } },
+    "pink":      { "default": { "hex": "#f5c2e7", "hex_stripped": "f5c2e7" } },
+    "mauve":     { "default": { "hex": "#cba6f7", "hex_stripped": "cba6f7" } },
+    "red":       { "default": { "hex": "#f38ba8", "hex_stripped": "f38ba8" } },
+    "maroon":    { "default": { "hex": "#eba0ac", "hex_stripped": "eba0ac" } },
+    "peach":     { "default": { "hex": "#fab387", "hex_stripped": "fab387" } },
+    "yellow":    { "default": { "hex": "#f9e2af", "hex_stripped": "f9e2af" } },
+    "green":     { "default": { "hex": "#a6e3a1", "hex_stripped": "a6e3a1" } },
+    "teal":      { "default": { "hex": "#94e2d5", "hex_stripped": "94e2d5" } },
+    "sky":       { "default": { "hex": "#89dceb", "hex_stripped": "89dceb" } },
+    "sapphire":  { "default": { "hex": "#74c7ec", "hex_stripped": "74c7ec" } },
+    "blue":      { "default": { "hex": "#89b4fa", "hex_stripped": "89b4fa" } },
+    "lavender":  { "default": { "hex": "#b4befe", "hex_stripped": "b4befe" } },
+
+    "text":      { "default": { "hex": "#cdd6f4", "hex_stripped": "cdd6f4" } },
+    "subtext1":  { "default": { "hex": "#bac2de", "hex_stripped": "bac2de" } },
+    "subtext0":  { "default": { "hex": "#a6adc8", "hex_stripped": "a6adc8" } },
+    "overlay2":  { "default": { "hex": "#9399b2", "hex_stripped": "9399b2" } },
+    "overlay1":  { "default": { "hex": "#7f849c", "hex_stripped": "7f849c" } },
+    "overlay0":  { "default": { "hex": "#6c7086", "hex_stripped": "6c7086" } },
+    "surface2":  { "default": { "hex": "#585b70", "hex_stripped": "585b70" } },
+    "surface1":  { "default": { "hex": "#45475a", "hex_stripped": "45475a" } },
+    "surface0":  { "default": { "hex": "#313244", "hex_stripped": "313244" } },
+    "base":      { "default": { "hex": "#1e1e2e", "hex_stripped": "1e1e2e" } },
+    "mantle":    { "default": { "hex": "#181825", "hex_stripped": "181825" } },
+    "crust":     { "default": { "hex": "#11111b", "hex_stripped": "11111b" } },
+
+    "primary":   { "default": { "hex": "#cba6f7", "hex_stripped": "cba6f7" } },
+    "on_primary":{ "default": { "hex": "#11111b", "hex_stripped": "11111b" } },
+    "background":{ "default": { "hex": "#1e1e2e", "hex_stripped": "1e1e2e" } },
+    "surface":   { "default": { "hex": "#181825", "hex_stripped": "181825" } },
+    "on_surface":{ "default": { "hex": "#cdd6f4", "hex_stripped": "cdd6f4" } }
+  }
+}
+

@@ -1,0 +1,34 @@
+@define-color rosewater {{colors.rosewater.default.hex}};
+@define-color flamingo  {{colors.flamingo.default.hex}};
+@define-color pink      {{colors.pink.default.hex}};
+@define-color mauve     {{colors.mauve.default.hex}};
+@define-color red       {{colors.red.default.hex}};
+@define-color maroon    {{colors.maroon.default.hex}};
+@define-color peach     {{colors.peach.default.hex}};
+@define-color yellow    {{colors.yellow.default.hex}};
+@define-color green     {{colors.green.default.hex}};
+@define-color teal      {{colors.teal.default.hex}};
+@define-color sky       {{colors.sky.default.hex}};
+@define-color sapphire  {{colors.sapphire.default.hex}};
+@define-color blue      {{colors.blue.default.hex}};
+@define-color lavender  {{colors.lavender.default.hex}};
+
+@define-color text      {{colors.text.default.hex}};
+@define-color subtext1  {{colors.subtext1.default.hex}};
+@define-color subtext0  {{colors.subtext0.default.hex}};
+@define-color overlay2  {{colors.overlay2.default.hex}};
+@define-color overlay1  {{colors.overlay1.default.hex}};
+@define-color overlay0  {{colors.overlay0.default.hex}};
+@define-color surface2  {{colors.surface2.default.hex}};
+@define-color surface1  {{colors.surface1.default.hex}};
+@define-color surface0  {{colors.surface0.default.hex}};
+@define-color base      {{colors.base.default.hex}};
+@define-color mantle    {{colors.mantle.default.hex}};
+@define-color crust     {{colors.crust.default.hex}};
+
+@define-color primary    {{colors.mauve.default.hex}};
+@define-color on_primary {{colors.crust.default.hex}};
+@define-color background {{colors.base.default.hex}};
+@define-color surface    {{colors.mantle.default.hex}};
+@define-color on_surface {{colors.text.default.hex}};
+

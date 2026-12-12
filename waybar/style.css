@@ -1,0 +1,129 @@
+@import "colors.css";
+
+* {
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: @crust;
+    color: @text;
+    border-bottom: 2px solid @surface0;
+}
+
+#workspaces {
+    padding: 2px 4px;
+}
+
+#workspaces button {
+    color: @overlay1;
+    padding: 0 8px;
+    margin: 2px;
+    border-radius: 6px;
+    transition: all 0.1s ease;
+}
+
+#workspaces button:hover {
+    background-color: @surface0;
+    color: @text;
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+    background-color: @mauve;
+    color: @crust;
+}
+
+#workspaces button.urgent {
+    background-color: @red;
+    color: @crust;
+}
+
+#window {
+    color: @subtext1;
+    font-weight: normal;
+    padding: 0 10px;
+}
+
+#clock,
+#battery,
+#cpu,
+#memory,
+#temperature,
+#network,
+#pulseaudio,
+#backlight,
+#tray,
+#custom-power {
+    background-color: @base;
+    padding: 0 12px;
+    margin: 4px 3px;
+    border-radius: 8px;
+}
+
+#clock {
+    color: @lavender;
+    margin-right: 6px;
+}
+
+#cpu {
+    color: @sapphire;
+}
+
+#memory {
+    color: @peach;
+}
+
+#temperature {
+    color: @yellow;
+}
+
+#temperature.critical {
+    background-color: @red;
+    color: @crust;
+}
+
+#network {
+    color: @blue;
+}
+
+#network.disconnected {
+    color: @overlay0;
+}
+
+#pulseaudio {
+    color: @teal;
+}
+
+#pulseaudio.muted {
+    color: @overlay0;
+}
+
+#backlight {
+    color: @yellow;
+}
+
+#battery {
+    color: @green;
+}
+
+#battery.charging, #battery.plugged {
+    color: @green;
+}
+
+#battery.warning:not(.charging) {
+    color: @yellow;
+}
+
+#battery.critical:not(.charging) {
+    background-color: @red;
+    color: @crust;
+}
+
+#tray {
+    background-color: @mantle;
+}

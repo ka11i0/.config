@@ -1,1 +1,61 @@
-@theme "/usr/share/rofi/themes/Arc-Dark.rasi"
+@import "colors.rasi"
+
+window {
+    background-color: @base;
+    border:           2px;
+    border-color:     @mauve;
+    border-radius:    10px;
+}
+
+mainbox {
+    background-color: transparent;
+}
+
+inputbar {
+    background-color: @mantle;
+    text-color:       @text;
+    border-radius:    6px;
+    padding:          8px;
+}
+
+prompt, entry {
+    background-color: transparent;
+    text-color:       @text;
+}
+
+listview {
+    background-color: transparent;
+    lines:            8;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color: transparent;
+    text-color:       @subtext1;
+}
+
+element normal.active,
+element alternate.active {
+    background-color: transparent;
+    text-color:       @blue;
+}
+
+element normal.urgent,
+element alternate.urgent {
+    background-color: transparent;
+    text-color:       @red;
+}
+
+element selected.normal,
+element selected.active,
+element selected.urgent {
+    background-color: @surface0;
+    text-color:       @mauve;
+}
+
+element-text,
+element-icon {
+    background-color: transparent;
+    text-color:       inherit;
+}
+

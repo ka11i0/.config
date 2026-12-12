@@ -1,0 +1,18 @@
+# matugen json ~/.config/matugen/mocha.json
+[config]
+reload_apps = true
+
+[templates.waybar]
+input_path = "~/.config/matugen/templates/waybar.css"
+output_path = "~/.config/waybar/colors.css"
+post_hook = "pkill -SIGUSR2 waybar"
+
+[templates.rofi]
+input_path = "~/.config/matugen/templates/rofi.rasi"
+output_path = "~/.config/rofi/colors.rasi"
+
+[templates.sway]
+input_path = "~/.config/matugen/templates/sway.conf"
+output_path = "~/.config/sway/colors"
+post_hook = "swaymsg reload"
+
